@@ -33,8 +33,10 @@ test("timeout → FetchError timeout", async () => {
 });
 test("minInterval spaces calls", async () => {
   const f = createFetcher({ fetchImpl: fakeFetch([{ match: "https://a/", body: "x" }]), minIntervalMs: 30 });
+  // A timer may fire a millisecond or two early against the wall clock on a busy runner (it failed the 12-01 crawl at
+  // 29 ms), so the spacing is checked with that much slack.
   const t0 = Date.now(); await f.text("https://a/1"); await f.text("https://a/2");
-  assert.ok(Date.now() - t0 >= 30);
+  assert.ok(Date.now() - t0 >= 27, "spaced by about the minimum interval: " + (Date.now() - t0) + " ms");
 });
 test("bytes(): returns Uint8Array", async () => {
   const f = createFetcher({ fetchImpl: fakeFetch([{ match: "https://a/", body: new Uint8Array([1, 2, 3]) }]), minIntervalMs: 0 });
