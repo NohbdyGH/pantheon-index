@@ -30,7 +30,7 @@ test("a valid world becomes a scenario record whose payload file is named by its
   const body = JSON.parse(fs.readFileSync(path.join(out, rec.p.u.split("/index/")[1]), "utf8"));
   assert.deepEqual(Object.keys(body).sort(), ["kind", "payload", "v"]); assert.equal(body.kind, "scenario"); assert.equal(body.v, 1);
   assert.equal(body.payload.from.id, "alacria"); assert.equal(body.payload.world.cast[0].name, "Mira");
-  assert.deepEqual(meta, { id: "last-horizon-worlds", label: "Last Horizon worlds", kinds: ["scenario"], status: "live", transport: "crawler", caps: { s: "index", i: true, o: true } });
+  assert.deepEqual(meta, { id: "last-horizon-worlds", label: "Last Horizon", kinds: ["scenario"], status: "live", transport: "crawler", caps: { s: "index", i: true, o: false } });
 });
 
 test("adult worlds with no pantheon, ready-* entries, the worlds index and sealed entries are skipped without error", async () => {

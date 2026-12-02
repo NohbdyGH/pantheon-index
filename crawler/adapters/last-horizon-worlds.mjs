@@ -13,8 +13,8 @@ const REPO = "PEEPEEBOY69/nohbdy-assets";
 export const MANIFEST_URL = `https://cdn.jsdelivr.net/gh/${REPO}@main/last-horizon/manifest-2.json`;
 export const MANIFEST_FALLBACK = `https://raw.githubusercontent.com/${REPO}/main/last-horizon/manifest-2.json`;
 export const meta = {
-  id: "last-horizon-worlds", label: "Last Horizon worlds", kinds: ["scenario"], status: "live", transport: "crawler",
-  caps: { s: "index", i: true, o: true },
+  id: "last-horizon-worlds", label: "Last Horizon", kinds: ["scenario"], status: "live", transport: "crawler",
+  caps: { s: "index", i: true, o: false },
 };
 const ORIGIN = "https://perchance.org/last-horizon?pan=";
 const COMMIT = /^[0-9a-f]{40}$/, SHA = /^[0-9a-f]{64}$/, NAME = /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}$/, WID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
