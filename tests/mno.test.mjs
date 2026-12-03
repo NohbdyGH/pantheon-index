@@ -35,3 +35,17 @@ test("the real snapshot: 2051 records (export of 2026-12-03), no errors, no dupl
   assert.deepEqual(r.errors, []); assert.equal(r.records.length, 2051); assert.equal(new Set(r.records.map(x => x.id)).size, 2051);
   for (const x of r.records) assert.equal(validateRecord(x).ok, true, x.id);
 });
+
+test("a world the snapshot no longer lists is retired at once; nothing is retired when a snapshot record is broken (2026-12-03)", async () => {
+  const fs = await import("node:fs"); const os = await import("node:os"); const path = await import("node:path");
+  const { crawl } = await import("../crawler/adapters/mno.mjs");
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "mno-retire-"));
+  const rec = id => ({ id: "mno:scenario:" + id, k: "scenario", src: "mno", n: "W " + id, b: null, t: [], c: null, nsfw: false, o: "https://perchance.org/mnoengine#explore/" + id, p: { tr: "plain", u: "https://user.uploads.dev/file/0123456789abcdef0123456789abcdef.gz", f: "mno" }, caps: { s: "index", i: true, o: true }, tok: null, ts: 1795620941, lb: false, cr: "a" });
+  fs.writeFileSync(path.join(dir, "rec-000.json"), JSON.stringify([rec("a"), rec("b")]));
+  const previous = [{ id: "mno:scenario:a" }, { id: "mno:scenario:gone" }];
+  const r = await crawl(null, { ts: 1, dir, previous });
+  assert.deepEqual(r.retire, ["mno:scenario:gone"]);
+  fs.writeFileSync(path.join(dir, "rec-001.json"), JSON.stringify([{ id: "broken" }]));
+  const bad = await crawl(null, { ts: 1, dir, previous });
+  assert.ok(bad.errors.length > 0); assert.deepEqual(bad.retire, []);
+});

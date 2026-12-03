@@ -27,7 +27,7 @@ function convert(r) {
   return { rec: makeRecord({ src: meta.id, k: "scenario", nid: m[1], n: r.n, b: r.b, t: r.t, c: r.c ?? null, nsfw: r.nsfw === true, o: r.o, p: { tr: "plain", u: r.p.u, f: "mno" }, caps: meta.caps, tok: null, ts: Number.isFinite(r.ts) && r.ts > 0 ? r.ts : undefined, cr: r.cr }), valid: Number.isFinite(r.ts) && r.ts > 0 };
 }
 
-export async function crawl(fetcher, { ts, log = () => {}, dir = SNAPSHOT_DIR } = {}) {
+export async function crawl(fetcher, { ts, log = () => {}, dir = SNAPSHOT_DIR, previous = [] } = {}) {
   const errors = []; const byId = new Map(); let files = [], seen = 0;
   try { files = (await fs.readdir(dir)).filter(f => /^rec-\d{3}\.json$/.test(f)).sort(); } catch (e) { if (e.code !== "ENOENT") errors.push({ message: String(e.message || e) }); return { records: [], errors }; }
   for (const f of files) {
@@ -42,6 +42,9 @@ export async function crawl(fetcher, { ts, log = () => {}, dir = SNAPSHOT_DIR } 
     }
   }
   const records = [...byId.values()];
-  log(`${meta.id}: ${records.length} worlds from ${seen} snapshot records in ${files.length} files, ${errors.length} rejected`);
-  return { records, errors };
+  // The snapshot is the whole catalog (2026-12-03), so a world it no longer lists was deleted by its author and goes
+  // now, not after the merge's 30 days. Only when every snapshot record read cleanly: a broken file retires nothing.
+  const retire = records.length && !errors.length ? (previous || []).map(r => r && r.id).filter(id => typeof id === "string" && !byId.has(id)) : [];
+  log(`${meta.id}: ${records.length} worlds from ${seen} snapshot records in ${files.length} files, ${errors.length} rejected, ${retire.length} retired`);
+  return { records, errors, retire };
 }
