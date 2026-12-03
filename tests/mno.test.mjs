@@ -29,9 +29,9 @@ test("a bad file or a missing folder never crashes", async () => {
   const r = await crawl(null, { ts: 1, dir }); assert.equal(r.records.length, 0); assert.equal(r.errors.length, 2);
   assert.deepEqual(await crawl(null, { ts: 1, dir: "/nonexistent-dir-xyz" }), { records: [], errors: [] });
 });
-test("the real snapshot: 1626 records, no errors, no duplicates, nothing fetched", async () => {
+test("the real snapshot: 2051 records (export of 2026-12-03), no errors, no duplicates, nothing fetched", async () => {
   assert.ok(SNAPSHOT_DIR.endsWith(path.join("crawler", "snapshots", "mno")));
   const r = await crawl({ text() { throw new Error("network"); }, json() { throw new Error("network"); } }, { ts: 1800000000 });
-  assert.deepEqual(r.errors, []); assert.equal(r.records.length, 1626); assert.equal(new Set(r.records.map(x => x.id)).size, 1626);
+  assert.deepEqual(r.errors, []); assert.equal(r.records.length, 2051); assert.equal(new Set(r.records.map(x => x.id)).size, 2051);
   for (const x of r.records) assert.equal(validateRecord(x).ok, true, x.id);
 });

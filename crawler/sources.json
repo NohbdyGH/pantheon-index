@@ -711,7 +711,7 @@
    "perchance.org"
   ],
   "probe": null,
-  "evidence": "2026-11-25: 1,626 user-published worlds in the engine's community catalog, exported from a browser into crawler/snapshots/mno/ (its server answers only its own page); pointer records, the world blobs stay at user.uploads.dev",
+  "evidence": "2026-12-03: 2,051 user-published worlds (catalog 2,057; 6 whose world file is gone from the host left out) in the engine's community catalog, exported from a browser and converted by crawler/import-mno-export.mjs into crawler/snapshots/mno/ (2026-11-25: 1,626) (its server answers only its own page); pointer records, the world blobs stay at user.uploads.dev",
   "terms": {
    "url": null,
    "read": "2026-11-25",
