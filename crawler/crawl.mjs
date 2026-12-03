@@ -11,6 +11,7 @@ import { discover, isIgnoredHost } from "./lib/aggregator.mjs";
 import { mergeWithPrevious } from "./lib/merge.mjs";
 import { writeSourceShards } from "./lib/shard.mjs";
 import { buildTagFacets } from "./lib/tags.mjs";
+import { isWorldRecord } from "./lib/world.mjs";
 import { buildManifest } from "./lib/manifest.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -85,6 +86,9 @@ export async function runCrawl({ outDir, fetcher = createFetcher({ robots: true 
 
   // Tag facets over everything we hold, so the plugin gets a real per-kind vocabulary (spec §8.2).
   const tags = buildTagFacets(allRecords);
+  // Worlds get a vocabulary of their own (2026-12-03): the scenario one mixes worlds with every other scenario, so a
+  // generator's worlds page could not offer chips that describe the worlds catalogue.
+  tags.world = buildTagFacets(allRecords.filter(isWorldRecord)).scenario;
   const tagsJson = JSON.stringify(tags);
   await fs.writeFile(path.join(outDir, "tags.json"), tagsJson);
   const adaptersJson = JSON.stringify(adapters); const sourcesJson = JSON.stringify(sources, null, 1);

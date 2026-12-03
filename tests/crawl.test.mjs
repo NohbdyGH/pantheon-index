@@ -77,7 +77,10 @@ test("runCrawl writes tags.json: per-kind facets over every record in the index,
   const { manifest } = await runCrawl({ outDir: out, fetcher: fetcher(), now: 1_700_000_000, limits: { huggingface: { datasets: 1, filesPerDataset: 5 }, github: { repos: 1, filesPerRepo: 5 } }, log: () => {} });
   assert.equal(manifest.tagsUrl, "tags.json");
   const tags = read(path.join(out, "tags.json"));
-  assert.deepEqual(Object.keys(tags).sort(), ["character", "lorebook", "scenario"]);
+  assert.deepEqual(Object.keys(tags).sort(), ["character", "lorebook", "scenario", "world"]);
+  // The worlds vocabulary (2026-12-03) counts worlds only: every count fits within the scenario one, and the MNO snapshot alone fills it.
+  assert.ok(tags.world.length > 0, "worlds have tags of their own");
+  const scen = new Map(tags.scenario.map(r => [r[0], r[1]])); for (const [t, n] of tags.world) if (scen.has(t)) assert.ok(n <= scen.get(t), t + ": " + n + " worlds but " + scen.get(t) + " scenarios");
   for (const rows of Object.values(tags)) for (const row of rows) { assert.equal(typeof row[0], "string"); assert.equal(typeof row[1], "number"); assert.ok(row[1] >= 2, "a facet needs more than one record"); assert.ok(row.length === 2 || typeof row[2] === "string"); }
   assert.ok(manifest.hashes["tags.json"], "hashed like every other file, so a rebuilt vocabulary invalidates the cached one");
 });
