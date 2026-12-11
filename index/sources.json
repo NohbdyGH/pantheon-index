@@ -27,16 +27,16 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 413,
-   "at": 1796931634,
+   "ms": 609,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 2191
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
-   "count": 127158,
-   "fresh": 19799,
+   "count": 126992,
+   "fresh": 27339,
    "error": null,
    "errors": 3
   }
@@ -62,13 +62,13 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 3455,
-   "at": 1796931634,
+   "ms": 216,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 1522
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": false,
    "count": 12490,
    "fresh": 0,
@@ -105,9 +105,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 192,
-   "at": 1796931634,
-   "consecutiveFailures": 126,
+   "ms": 141,
+   "at": 1797022273,
+   "consecutiveFailures": 127,
    "error": "http"
   }
  },
@@ -132,13 +132,13 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 844,
-   "at": 1796931634,
+   "ms": 583,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 9956468
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
    "count": 723,
    "fresh": 723,
@@ -169,13 +169,13 @@
    "status": 200,
    "cors": true,
    "kind": "other",
-   "ms": 251,
-   "at": 1796931634,
+   "ms": 489,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 2053305
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
    "count": 926,
    "fresh": 926,
@@ -207,16 +207,16 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 137,
-   "at": 1796931634,
+   "ms": 214,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 652
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
-   "count": 608,
-   "fresh": 608,
+   "count": 615,
+   "fresh": 615,
    "error": null,
    "errors": 2
   }
@@ -243,16 +243,16 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 442,
-   "at": 1796931634,
+   "ms": 415,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 5639
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
    "count": 1096,
-   "fresh": 765,
+   "fresh": 757,
    "error": null,
    "errors": 47
   }
@@ -287,16 +287,16 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 399,
-   "at": 1796931634,
+   "ms": 819,
+   "at": 1797022273,
    "consecutiveFailures": 0,
-   "bytes": 100491
+   "bytes": 99122
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
-   "count": 4477,
-   "fresh": 4341,
+   "count": 4475,
+   "fresh": 4334,
    "error": null,
    "errors": 0
   }
@@ -325,16 +325,16 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 596,
-   "at": 1796931634,
+   "ms": 987,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 1133
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
-   "count": 941,
-   "fresh": 921,
+   "count": 946,
+   "fresh": 926,
    "error": null,
    "errors": 0
   }
@@ -366,7 +366,7 @@
    "cors": false,
    "kind": "skipped",
    "ms": 34,
-   "at": 1796931634,
+   "at": 1797022273,
    "consecutiveFailures": 106,
    "error": "robots"
   }
@@ -387,9 +387,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 402,
-   "at": 1796931634,
-   "consecutiveFailures": 126,
+   "ms": 294,
+   "at": 1797022273,
+   "consecutiveFailures": 127,
    "error": "http"
   }
  },
@@ -409,8 +409,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 294,
-   "at": 1796931634,
+   "ms": 287,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 1746
   }
@@ -440,16 +440,16 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 393,
-   "at": 1796931634,
-   "consecutiveFailures": 96,
+   "ms": 215,
+   "at": 1797022273,
+   "consecutiveFailures": 97,
    "error": "http"
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
-   "count": 8796,
-   "fresh": 8731,
+   "count": 8802,
+   "fresh": 8738,
    "error": null,
    "errors": 0
   }
@@ -480,7 +480,7 @@
    "cors": false,
    "kind": "skipped",
    "ms": 494,
-   "at": 1796931634,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 2105611
   }
@@ -501,8 +501,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 1218,
-   "at": 1796931634,
+   "ms": 1205,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 28332
   }
@@ -523,8 +523,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 702,
-   "at": 1796931634,
+   "ms": 1224,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 3365
   }
@@ -545,9 +545,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 248,
-   "at": 1796931634,
-   "consecutiveFailures": 96,
+   "ms": 958,
+   "at": 1797022273,
+   "consecutiveFailures": 97,
    "error": "http"
   }
  },
@@ -575,16 +575,16 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 604,
-   "at": 1796931634,
+   "ms": 859,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 356377
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
-   "count": 6161,
-   "fresh": 6133,
+   "count": 6166,
+   "fresh": 6138,
    "error": null,
    "errors": 0
   }
@@ -605,8 +605,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 435,
-   "at": 1796931634,
+   "ms": 366,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 3232
   }
@@ -627,8 +627,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 296,
-   "at": 1796931634,
+   "ms": 166,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 24444
   }
@@ -649,8 +649,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 214,
-   "at": 1796931634,
+   "ms": 275,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 2817
   }
@@ -671,8 +671,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 295,
-   "at": 1796931634,
+   "ms": 293,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 16433
   }
@@ -694,9 +694,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 268,
-   "at": 1796931634,
-   "consecutiveFailures": 126,
+   "ms": 246,
+   "at": 1797022273,
+   "consecutiveFailures": 127,
    "error": "http"
   }
  },
@@ -716,10 +716,10 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 1589,
-   "at": 1796931634,
+   "ms": 1163,
+   "at": 1797022273,
    "consecutiveFailures": 0,
-   "bytes": 67943
+   "bytes": 68425
   }
  },
  {
@@ -738,8 +738,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 188,
-   "at": 1796931634,
+   "ms": 239,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 12169
   }
@@ -761,8 +761,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 244,
-   "at": 1796931634,
+   "ms": 239,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 23872
   }
@@ -783,8 +783,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 439,
-   "at": 1796931634,
+   "ms": 203,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 100166
   }
@@ -805,8 +805,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 717,
-   "at": 1796931634,
+   "ms": 494,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 20207
   }
@@ -827,8 +827,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 238,
-   "at": 1796931634,
+   "ms": 259,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 149650
   }
@@ -849,10 +849,10 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 1554,
-   "at": 1796931634,
+   "ms": 1712,
+   "at": 1797022273,
    "consecutiveFailures": 0,
-   "bytes": 338202
+   "bytes": 338440
   }
  },
  {
@@ -871,8 +871,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 1007,
-   "at": 1796931634,
+   "ms": 734,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 1859548
   }
@@ -893,8 +893,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 157,
-   "at": 1796931634,
+   "ms": 172,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 159317
   }
@@ -923,13 +923,13 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 240,
-   "at": 1796931634,
+   "ms": 297,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 16955
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
    "count": 133,
    "fresh": 133,
@@ -954,9 +954,9 @@
    "status": 0,
    "cors": false,
    "kind": "error",
-   "ms": 91,
-   "at": 1796931634,
-   "consecutiveFailures": 126,
+   "ms": 73,
+   "at": 1797022273,
+   "consecutiveFailures": 127,
    "error": "robots"
   }
  },
@@ -979,9 +979,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 136,
-   "at": 1796931634,
-   "consecutiveFailures": 126,
+   "ms": 77,
+   "at": 1797022273,
+   "consecutiveFailures": 127,
    "error": "http"
   }
  },
@@ -1002,8 +1002,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 244,
-   "at": 1796931634,
+   "ms": 294,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 92527
   }
@@ -1021,7 +1021,7 @@
   "note": "partnership ask",
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   }
  },
  {
@@ -1041,9 +1041,9 @@
    "status": 404,
    "cors": false,
    "kind": "error",
-   "ms": 261,
-   "at": 1796931634,
-   "consecutiveFailures": 126,
+   "ms": 442,
+   "at": 1797022273,
+   "consecutiveFailures": 127,
    "error": "http"
   }
  },
@@ -1063,8 +1063,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 1088,
-   "at": 1796931634,
+   "ms": 1063,
+   "at": 1797022273,
    "consecutiveFailures": 0,
    "bytes": 50701
   }
@@ -1087,10 +1087,10 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 277,
-   "at": 1796931634,
+   "ms": 1006,
+   "at": 1797022273,
    "consecutiveFailures": 0,
-   "bytes": 10412
+   "bytes": 8859
   }
  },
  {
@@ -1107,7 +1107,7 @@
   "evidence": "2026-10-15: the host does not resolve",
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   }
  },
  {
@@ -1129,10 +1129,10 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
    "count": 0,
    "fresh": 0,
@@ -1159,10 +1159,10 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
    "count": 13,
    "fresh": 13,
@@ -1191,10 +1191,10 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   },
   "lastCrawl": {
-   "at": 1796931634,
+   "at": 1797022273,
    "ok": true,
    "count": 2051,
    "fresh": 2051,
@@ -1224,7 +1224,7 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   }
  },
  {
@@ -1249,7 +1249,7 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   }
  },
  {
@@ -1279,7 +1279,7 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1796931634
+   "at": 1797022273
   }
  }
 ]
