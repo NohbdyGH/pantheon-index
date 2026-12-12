@@ -12,3 +12,8 @@ test("missing world files, hidden worlds, bad ids and bad urls are left out, and
   assert.deepEqual(dropped.map(d => d.why), ["world file missing on the host", "not published", "bad id", "no world file url"]);
   assert.throws(() => convertCatalog({}), /no \.all array/);
 });
+test("a pack's cold file fills a blank description, and never replaces one the record has (2026-12-12)", () => {
+  const { records } = convertCatalog([w({ worldId: "c1", description: "" }), w({ worldId: "c2", description: "Own words." })], new Set(), { c1: { v: 1, d: " From the cold file. " }, c2: { v: 1, d: "Ignored." } });
+  assert.deepEqual(records.map(r => r.b), ["From the cold file.", "Own words."]);
+  assert.equal(convertCatalog([w({ worldId: "c3", description: "" })]).records[0].b, null);
+});
