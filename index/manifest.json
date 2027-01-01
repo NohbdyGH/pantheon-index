@@ -1,13 +1,13 @@
 {
  "v": 1,
- "builtAt": 1798828717,
+ "builtAt": 1798841597,
  "base": {
   "primary": "https://cdn.jsdelivr.net/gh/NohbdyGH/pantheon-index@main/index/",
   "fallback": "https://raw.githubusercontent.com/NohbdyGH/pantheon-index/main/index/"
  },
  "sources": {
   "chub": {
-   "count": 120909,
+   "count": 120913,
    "heads": [
     "chub/head-000.json",
     "chub/head-001.json",
@@ -446,7 +446,7 @@
     "chub/rec-215.json",
     "chub/rec-216.json"
    ],
-   "bytes": 114820575,
+   "bytes": 114824718,
    "newest": "chub/new-000.json"
   },
   "chub-lorebooks": {
@@ -551,7 +551,7 @@
    "newest": "github/new-000.json"
   },
   "character-tavern": {
-   "count": 4555,
+   "count": 4557,
    "heads": [
     "character-tavern/head-000.json",
     "character-tavern/head-001.json",
@@ -574,20 +574,22 @@
     "character-tavern/rec-007.json",
     "character-tavern/rec-008.json"
    ],
-   "bytes": 5471197,
+   "bytes": 5473540,
    "newest": "character-tavern/new-000.json"
   },
   "aicharactercards": {
-   "count": 1024,
+   "count": 1149,
    "heads": [
     "aicharactercards/head-000.json",
-    "aicharactercards/head-001.json"
+    "aicharactercards/head-001.json",
+    "aicharactercards/head-002.json"
    ],
    "recs": [
     "aicharactercards/rec-000.json",
-    "aicharactercards/rec-001.json"
+    "aicharactercards/rec-001.json",
+    "aicharactercards/rec-002.json"
    ],
-   "bytes": 1137409,
+   "bytes": 1252304,
    "newest": "aicharactercards/new-000.json"
   },
   "risu-realm": {
@@ -628,11 +630,11 @@
     "risu-realm/rec-014.json",
     "risu-realm/rec-015.json"
    ],
-   "bytes": 8835194,
+   "bytes": 8835297,
    "newest": "risu-realm/new-000.json"
   },
   "botbooru": {
-   "count": 6590,
+   "count": 6596,
    "heads": [
     "botbooru/head-000.json",
     "botbooru/head-001.json",
@@ -665,7 +667,7 @@
     "botbooru/rec-012.json",
     "botbooru/rec-013.json"
    ],
-   "bytes": 7860953,
+   "bytes": 7868969,
    "newest": "botbooru/new-000.json"
   },
   "bronya-rand": {
@@ -702,7 +704,7 @@
    "newest": "last-horizon-worlds/new-000.json"
   },
   "mno": {
-   "count": 3718,
+   "count": 3698,
    "heads": [
     "mno/head-000.json",
     "mno/head-001.json",
@@ -721,8 +723,19 @@
     "mno/rec-005.json",
     "mno/rec-006.json"
    ],
-   "bytes": 3488253,
+   "bytes": 3470686,
    "newest": "mno/new-000.json"
+  },
+  "nightshade": {
+   "count": 4,
+   "heads": [
+    "nightshade/head-000.json"
+   ],
+   "recs": [
+    "nightshade/rec-000.json"
+   ],
+   "bytes": 4662,
+   "newest": "nightshade/new-000.json"
   }
  },
  "adaptersUrl": "adapters.json",
@@ -730,10 +743,10 @@
  "targetsUrl": "targets.json",
  "tagsUrl": "tags.json",
  "hashes": {
-  "adapters.json": "7ad893311d352aeadb6084e50827aa34b151ad3cd14402c76e5a921841b5a119",
-  "sources.json": "c7e2f58ce697b8b60e1905668e225e0b2a81d08186c1d2a1eb34efca738064d6",
+  "adapters.json": "7dfbc551da8e159fd52cd0944c986a5d989282e6a32f08c9b4912f91d22e7d74",
+  "sources.json": "798b1ee1abb0fa990868bc53c417cf38c4e62318487a88ac6e72182ce35f9e0f",
   "targets.json": "85b5a00229c181ee00839f93b69ca908d038303023d57c3f5b137858a9ba96b7",
-  "tags.json": "b67429271530213be6757c4124c388113c5559ba8775fb87120cba78c6897eb8",
+  "tags.json": "f2834d1d7b9a926ffc710b2073636137fc0bff53506cdf206ecbeda97a4bfacc",
   "chub/rec-000.json": "ac8e64c4117bbe269a92ee458fadfe95eec1e59ca6e01b2f43b50b2cc850f21c",
   "chub/head-000.json": "19eea109a1edcb48f7b91dd9161cca748f7be5867c1cd19c4ab4c416813e1c27",
   "chub/rec-001.json": "5f3937c9182dc98e48b1d4aea116eb973c051a9ce743f22816888da6a8161a5c",
@@ -1166,9 +1179,9 @@
   "chub/head-214.json": "e34c33abb74b128049e2a6ff5a37bb6db82393203253996ae0d3bb01ec82f2b0",
   "chub/rec-215.json": "ae9b27d86f2e1caf7bd77ba415027ff3b29651d7e2acf16d0fa85e020435e19c",
   "chub/head-215.json": "63a167dc828a4025dbc21ca26fffa04eaedbe198b65f92ef2910cafc5f804aed",
-  "chub/rec-216.json": "e85104fd523686435779b61b902db80528da937992762e567195eba87c1984c5",
-  "chub/head-216.json": "89277bd4201fe88794391ced8aec34a56a39b6945682364ce267338d49111a39",
-  "chub/new-000.json": "2ae888c5b02a27d230502544d89963d8cde374a753e0b6e178795c88fb38a744",
+  "chub/rec-216.json": "6b8bdd86b5c0c9fa48e0abcfc8197b74c8c2486140a6ccfdc30358f5e9f98ff8",
+  "chub/head-216.json": "d01491ddbc6343bdc14d64093f0749dc56547430d478cd49d6668fcf38d238f6",
+  "chub/new-000.json": "21492a3440a692f2c30da4d8d1483ec70df7aef3c92c3733f5eb211567c001cd",
   "chub-lorebooks/rec-000.json": "07d4a6606ac752862c094719971cda35946d42dd002b856603b9f718740f3ad9",
   "chub-lorebooks/head-000.json": "086b312248fdc1764f2fabceebd926a0cd67be9ee05643eaad44cdf59fb22a74",
   "chub-lorebooks/rec-001.json": "035b6ef27bb9fe60a6bd5bd5aa31074038fd334efa692e850de2fd41498a6db5",
@@ -1246,14 +1259,16 @@
   "character-tavern/head-006.json": "d6c42daa4774a4a71697d3043a20c0c75a38537dace22caca1e9ef8964bcd76c",
   "character-tavern/rec-007.json": "ad172cecf413f9c60a2445c3969b5a2ab53d23a28f1247f5f91c68b8f7bd9644",
   "character-tavern/head-007.json": "f8c664889b0b087c4f6be31e0010ab824b3759f90877e8555282f76f4a3d17c3",
-  "character-tavern/rec-008.json": "a45985f3d4991ccf37bb354e2e7c986103ab987f13e1d5d75ea34d1819e3fb0b",
-  "character-tavern/head-008.json": "6ebdf0b89aeee0908e4b3c0823741098bcb94c1bd88705c94de00237d18e53b2",
-  "character-tavern/new-000.json": "c75698ceafb13c5cabdc5016475be33107f411c19f1d52545f2f69874c6dc13a",
+  "character-tavern/rec-008.json": "fc07ab039b2bf94eab55c6997cc956a87b029a0e1d289a96f047cf65d3de4d64",
+  "character-tavern/head-008.json": "f7a1d992cfe9f31accc67809ef42694ad91510c640002c2fe63d8450cf164b8d",
+  "character-tavern/new-000.json": "caca3c602a8e5e116136c12c1c5e437cb8099eeb50c225e39448d4f825b42cc7",
   "aicharactercards/rec-000.json": "237d2576205e754df86e5b5253a8d1dd860c7c415538e94b71046cd54d8cc8c6",
   "aicharactercards/head-000.json": "ce8dbad3a374be006f6ece9da55f4fcf00d730fa8cef5def5fa5cfb75055d0ef",
-  "aicharactercards/rec-001.json": "928cde8cbf46c3fe985bbcb699d23ac60b2097b0622372446554348c174a7da1",
-  "aicharactercards/head-001.json": "ae85dfe0d394e2fff420eb38ec4dcf439350510afd52f8f888add3cd6a804d4a",
-  "aicharactercards/new-000.json": "bd2f712eef4a2c943ac165c5db7cd96ecf36c83a9cf0654a10549cf9332404dd",
+  "aicharactercards/rec-001.json": "b85f580ac7840dd11258b574285f7483b78f7685523a8b09291e81c281706eb1",
+  "aicharactercards/head-001.json": "7ab76aea6b6bae1b78227e8e8f0e0870070863e4ad03c3782705563401b95618",
+  "aicharactercards/rec-002.json": "09f31c3fd894e6ae17d2ab2a844d11369e48365d89730760dc6336b7d4bbfe09",
+  "aicharactercards/head-002.json": "b5d7f6798ddb109e93e71e2cdec58ea2390df19070f34fc7525382d66c4c1b4d",
+  "aicharactercards/new-000.json": "a246fa2bf20e0ed4869d420d7c4591c713bf14b265b82fd9112b972411ef9496",
   "risu-realm/rec-000.json": "d7351c537de6ef048696bf0b43401e8a3762c1007fa8bc9d51d53c601a188d3c",
   "risu-realm/head-000.json": "aa9544462b03472d94ebe71af8e34b59ef5a11d5ebaefb3f39baf3b11a5833cb",
   "risu-realm/rec-001.json": "15d2f1fa375c141356b6591229b65319f94674aaf14a4e3eb3eb551957334e49",
@@ -1284,9 +1299,9 @@
   "risu-realm/head-013.json": "4e88854bdb878c012a610d2b87f625119dcc605a53a77f5ec86bb9c92fe92392",
   "risu-realm/rec-014.json": "6c6494c9c5c5b3ef32c216d4b4cefaf64427a9418f372e64e691107bc72687f7",
   "risu-realm/head-014.json": "fe6ea967e796cd9109dab2ffecdaa45cc61ca73ec9b905b20f45098ccefc2013",
-  "risu-realm/rec-015.json": "cded3f747eaa30292fb6b6637fa0a7d9df87381078b78794fc8dd57d69339aba",
-  "risu-realm/head-015.json": "d8fe97c1691839eff8c37cd6ce081eab64d880bf6b59ad9557cdfabf9a625162",
-  "risu-realm/new-000.json": "bcd72f7f24ddb17705cfc510571be42f7557eca09e6c2a59962bf755aca67d3c",
+  "risu-realm/rec-015.json": "d40ad956b856764f4b35f50ba78dda5900b98d7d98f316dda922b7caddfe2b81",
+  "risu-realm/head-015.json": "cf82a68779be08dfc50b5bafbb5d7fd49c68adc831c4cf7b67b29f48462a22fa",
+  "risu-realm/new-000.json": "04b9f1038b572b64697684d10b1e26923a85c5e0a14f9fb118619eba25c64856",
   "botbooru/rec-000.json": "dbd4d9abe7107dca03b78b23577f5b6b140a2b730f8a0e3f73856ed02e3870d9",
   "botbooru/head-000.json": "a5017c13c5b221a8c9e636a0f0a26192c9f39ddc6521c023d688d8410bc518fe",
   "botbooru/rec-001.json": "d8cb3ffd4f5ae527b0410ede88b1f3431b0205cfca8386fdfa50df251161bbcc",
@@ -1313,9 +1328,9 @@
   "botbooru/head-011.json": "949e57aea819f8d11eaaac4cff48d0a89ab66f609916158e394458e5219ce3e0",
   "botbooru/rec-012.json": "2d355dfe10c35b5af456a41286aab58da295fd2396ef7a1f8a0c80354cecdc8c",
   "botbooru/head-012.json": "faf26fe69b98448de9f037f1f6c3411333a6218392782017a6d26c3b599c62ed",
-  "botbooru/rec-013.json": "b96e12149cbf831907f63c69b13dd6ea6abec413814f84e0ce59f5e862d13818",
-  "botbooru/head-013.json": "0dbeda79aaea136fa26547e0266f4f38eaacf69c487f29cf9697d7f4410b38c0",
-  "botbooru/new-000.json": "131c50ddefb56c1e90e00121812cd0badd32a231296ab8115658a9474b4d733e",
+  "botbooru/rec-013.json": "ca18f169100916b015a809a9f89d3d15c39c3a15635253f9275273b8501c62b0",
+  "botbooru/head-013.json": "9460038e3206c44e9eb9ad35e67bb81a41d8a4bd27730f941eab0008cbc88c1e",
+  "botbooru/new-000.json": "e0a4b0d11901302fa580743304015016bae99fd0fa2a77306a37bd0efe9acdba",
   "bronya-rand/rec-000.json": "bf27abbf505781d8c6f5a316b8a61242c93c3ffb6155c7f4116758a0da592fe0",
   "bronya-rand/head-000.json": "98929cf054b8edc4a08ce406df38471f49c99b2baa4b5c27d62b1b76877b6639",
   "bronya-rand/new-000.json": "98929cf054b8edc4a08ce406df38471f49c99b2baa4b5c27d62b1b76877b6639",
@@ -1325,21 +1340,23 @@
   "last-horizon-worlds/rec-000.json": "c05c1652c5af8584d5cf2ccf5513a2ff265b358f11f26f8b9d21333ab5cd26ee",
   "last-horizon-worlds/head-000.json": "beb8f5fb29390d2b166bc34b004d009e91ce3d5d2b381bd4a3ba29ff2442c907",
   "last-horizon-worlds/new-000.json": "af74cd245e3a6d9b90159069d764b722c942b8277f8dd6b8e5a6185a534cdc2b",
-  "mno/rec-000.json": "feb98a834886a9dfe403251c12e1a2da084329e15b16f4123647a446c299eebc",
-  "mno/head-000.json": "89af2ef8bdcb1ed046ca8b2a6de5849194f22abd3632c1c6c5dfde0e8f071142",
-  "mno/rec-001.json": "4a28c9ef1b08d6d1ecd888aa356ecbe8d1aa02c01538fa7eaa34ed5e4dc81672",
-  "mno/head-001.json": "8d39ce385b343b53c17d49dafd8e76ab21aca41aa769dcf5c323a045d9886bd8",
-  "mno/rec-002.json": "4e36e0b146fa21dfaa64ce03e4bc6845d838a98abcd955028ff6248dde8ff9a6",
-  "mno/head-002.json": "2df5333951794c78cf55625661453fb22ff53f7a503464b202214644ac44f3da",
-  "mno/rec-003.json": "b534b7aecabde56a72c516b3eef958af6779dfb1c600516e2ccc21cce6c34851",
-  "mno/head-003.json": "58c5dff5c46c611f7e3c38d959345d2aad4ab21ebace39296a12b492a3f7ccab",
-  "mno/rec-004.json": "06d9344b97286562f5582d0c4b86b53ce2ac03be763496461db37b28d9b8069f",
-  "mno/head-004.json": "f8f6d4f780123b8db84b618298e306bd66a6b2935a82304e6ec7168a7d3fa978",
-  "mno/rec-005.json": "c896822baa8ec0202e5209155abc938f787fb98aec3fbe95f04b34fa0a321d6e",
-  "mno/head-005.json": "e3b30e42f82232415d6e725a68fbff877d5d7ba08379e76dabf5f485437ecd66",
+  "mno/rec-000.json": "94d5727aecde673010ad10759de5d5e491b1a9f0b42b1a0cb8164ca70f57eb4c",
+  "mno/head-000.json": "b7a54c28d623579eacf9d844b431ca8eb05b222baccbebc8c9a36dd374b0d59a",
+  "mno/rec-001.json": "e4d4f87b66af68475721b1cf7f777f0ecea13aeb95afdc8851b1915ac582bc7d",
+  "mno/head-001.json": "365ad9905a0cc80b59a7f5e5aaf7465f305b4c0f768063e869d09a6e4bbe227b",
+  "mno/rec-002.json": "dcc36ba0f42fb181836d471c586639cca8e0e5806b988a03ecb811ddb7e4470c",
+  "mno/head-002.json": "747ba1cdb84053adf4f2af88abdf7d5d2dcb535e7bf715ba0c516c6993c1c298",
+  "mno/rec-003.json": "9660ef301e5ff66dd843810499a54ebeff901ec2359492f074808e3520862eed",
+  "mno/head-003.json": "1daf758c304a13b4785fdd2274ce32489d2e0ad1a949865af0b08ec4f907774b",
+  "mno/rec-004.json": "659311569d620352f730f7f5e09d33f27ac838e933e955ff83350eff1be6654e",
+  "mno/head-004.json": "7b323f492c35229c7ec3a7337331d1c80f223601498c3012a20501c76799ac73",
+  "mno/rec-005.json": "d57955d65c040ba6f38c1c7cc8453ee40c444ae9e5f666da1195f696f536473b",
+  "mno/head-005.json": "96b1533567ea01c3dd44d254d4cb26c58f96b1527d76a0d3dc94a06c79260357",
   "mno/rec-006.json": "9b7e3a5c86f94d400baeefdeffa821b257a4e1bca0ef3058d43395392affb57d",
   "mno/head-006.json": "47bf30b8d09b565fa06b788acf70f3480497563c015a537e701c294d84cfaebf",
-  "mno/new-000.json": "05a532928737dfdf7b27d2c0070f5af64f026521cdaaa48608e4b84f1695c86c"
- },
- "commit": "58a601d1e9da5a7d6169f9661b78f66dccf9ba16"
+  "mno/new-000.json": "5b6e468c82eb23ee2d38f8dcaf3f4831f6931b0e1cb61583e00ed1133317a5d3",
+  "nightshade/rec-000.json": "841d9f3eb70e6bc028eca107f84c116b06a23bab4924d37ac06366e49de47148",
+  "nightshade/head-000.json": "324b89f09b07c9af1a9772445f40aff3a852b327869c35aecc1973d035445790",
+  "nightshade/new-000.json": "3ead9a6856322c2a29f0364222d65fcc839a81d6fbe2667ba08c90c479b23e4b"
+ }
 }

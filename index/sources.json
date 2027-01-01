@@ -27,16 +27,16 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 509,
-   "at": 1798828717,
+   "ms": 391,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 2190
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
-   "count": 120909,
-   "fresh": 19799,
+   "count": 120913,
+   "fresh": 22399,
    "error": null,
    "errors": 3
   }
@@ -62,13 +62,13 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 237,
-   "at": 1798828717,
+   "ms": 239,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 1522
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": false,
    "count": 13023,
    "fresh": 0,
@@ -82,13 +82,13 @@
   "kinds": [
    "scenario"
   ],
-  "status": "live",
+  "status": "blocked",
   "adapter": "fictionlab.json",
   "hosts": [
    "fictionlab.ai"
   ],
   "probe": "https://fictionlab.ai/api/search?version=2&keyw=&size=1&searchType=scenarios&sortType=trending&time=all_time&page=0&mature=false",
-  "evidence": "2026-10-20: its live search runs in the plugin again; its terms forbid automated data gathering and Cash decided to keep it (terms.override)",
+  "evidence": "2027-01-01: taken out by the owner: it has been off for a long time; the live page got no answer in time and a plain request gets HTTP 403. Its terms also forbid automated gathering.",
   "crawl": false,
   "terms": {
    "url": "https://fictionlab.ai/terms-of-service",
@@ -105,9 +105,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 195,
-   "at": 1798828717,
-   "consecutiveFailures": 150,
+   "ms": 202,
+   "at": 1798841597,
+   "consecutiveFailures": 151,
    "error": "http"
   }
  },
@@ -132,13 +132,13 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 853,
-   "at": 1798828717,
+   "ms": 721,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 9956468
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 723,
    "fresh": 723,
@@ -169,13 +169,13 @@
    "status": 200,
    "cors": true,
    "kind": "other",
-   "ms": 172,
-   "at": 1798828717,
+   "ms": 529,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 2053305
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 926,
    "fresh": 926,
@@ -207,13 +207,13 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 188,
-   "at": 1798828717,
+   "ms": 222,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 1244
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 616,
    "fresh": 609,
@@ -243,18 +243,18 @@
    "status": 200,
    "cors": true,
    "kind": "json",
-   "ms": 365,
-   "at": 1798828717,
+   "ms": 349,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 5639
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 921,
    "fresh": 764,
    "error": null,
-   "errors": 41
+   "errors": 43
   }
  },
  {
@@ -287,16 +287,16 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 450,
-   "at": 1798828717,
+   "ms": 449,
+   "at": 1798841597,
    "consecutiveFailures": 0,
-   "bytes": 103337
+   "bytes": 103208
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
-   "count": 4555,
-   "fresh": 4445,
+   "count": 4557,
+   "fresh": 4447,
    "error": null,
    "errors": 0
   }
@@ -305,7 +305,8 @@
   "id": "aicharactercards",
   "label": "AI Character Cards",
   "kinds": [
-   "character"
+   "character",
+   "lorebook"
   ],
   "status": "live",
   "hosts": [
@@ -313,28 +314,28 @@
    "api.aicharactercards.com"
   ],
   "probe": "https://api.aicharactercards.com/",
-  "evidence": "open JSON listing at api.aicharactercards.com/api/cards, ~560 cards; /uploads/ is CORS-open (2026-09-02)",
+  "evidence": "open JSON listing at api.aicharactercards.com/api/cards, ~560 cards; /uploads/ is CORS-open (2026-09-02); 123 lorebooks at /api/lorebooks, listed only (2027-01-01)",
   "adapter": "aicharactercards.mjs",
   "terms": {
    "url": "https://aicharactercards.com/terms",
    "read": "2026-10-15",
    "verdict": "silent",
-   "note": "no clause on crawling; downloads capped at 10 a minute per user, and the crawler never uses /download"
+   "note": "no clause on crawling; downloads capped at 10 a minute per user, and the crawler never uses /download; a visitor opening a lorebook does"
   },
   "sweep": {
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 777,
-   "at": 1798828717,
+   "ms": 779,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 1133
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
-   "count": 1024,
-   "fresh": 1014,
+   "count": 1149,
+   "fresh": 1139,
    "error": null,
    "errors": 0
   }
@@ -366,7 +367,7 @@
    "cors": false,
    "kind": "skipped",
    "ms": 34,
-   "at": 1798828717,
+   "at": 1798841597,
    "consecutiveFailures": 106,
    "error": "robots"
   }
@@ -387,9 +388,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 453,
-   "at": 1798828717,
-   "consecutiveFailures": 150,
+   "ms": 427,
+   "at": 1798841597,
+   "consecutiveFailures": 151,
    "error": "http"
   }
  },
@@ -409,8 +410,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 274,
-   "at": 1798828717,
+   "ms": 270,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 1746
   }
@@ -440,13 +441,13 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 249,
-   "at": 1798828717,
-   "consecutiveFailures": 120,
+   "ms": 281,
+   "at": 1798841597,
+   "consecutiveFailures": 121,
    "error": "http"
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 8945,
    "fresh": 8881,
@@ -480,7 +481,7 @@
    "cors": false,
    "kind": "skipped",
    "ms": 494,
-   "at": 1798828717,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 2105611
   }
@@ -501,8 +502,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 1032,
-   "at": 1798828717,
+   "ms": 967,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 28332
   }
@@ -523,8 +524,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 990,
-   "at": 1798828717,
+   "ms": 991,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 3365
   }
@@ -545,9 +546,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 599,
-   "at": 1798828717,
-   "consecutiveFailures": 120,
+   "ms": 571,
+   "at": 1798841597,
+   "consecutiveFailures": 121,
    "error": "http"
   }
  },
@@ -575,16 +576,16 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 793,
-   "at": 1798828717,
+   "ms": 810,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 389650
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
-   "count": 6590,
-   "fresh": 6561,
+   "count": 6596,
+   "fresh": 6567,
    "error": null,
    "errors": 0
   }
@@ -605,8 +606,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 611,
-   "at": 1798828717,
+   "ms": 294,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 3232
   }
@@ -627,8 +628,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 161,
-   "at": 1798828717,
+   "ms": 254,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 25361
   }
@@ -649,8 +650,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 563,
-   "at": 1798828717,
+   "ms": 276,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 2817
   }
@@ -671,8 +672,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 278,
-   "at": 1798828717,
+   "ms": 277,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 16271
   }
@@ -694,9 +695,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 255,
-   "at": 1798828717,
-   "consecutiveFailures": 150,
+   "ms": 258,
+   "at": 1798841597,
+   "consecutiveFailures": 151,
    "error": "http"
   }
  },
@@ -716,8 +717,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 1482,
-   "at": 1798828717,
+   "ms": 1379,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 74316
   }
@@ -738,8 +739,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 609,
-   "at": 1798828717,
+   "ms": 225,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 12169
   }
@@ -761,8 +762,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 304,
-   "at": 1798828717,
+   "ms": 276,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 12537
   }
@@ -783,8 +784,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 403,
-   "at": 1798828717,
+   "ms": 355,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 100166
   }
@@ -805,8 +806,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 723,
-   "at": 1798828717,
+   "ms": 682,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 20207
   }
@@ -827,8 +828,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 261,
-   "at": 1798828717,
+   "ms": 412,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 149650
   }
@@ -849,10 +850,10 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 1501,
-   "at": 1798828717,
+   "ms": 1445,
+   "at": 1798841597,
    "consecutiveFailures": 0,
-   "bytes": 386227
+   "bytes": 386256
   }
  },
  {
@@ -871,8 +872,8 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 577,
-   "at": 1798828717,
+   "ms": 520,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 1863182
   }
@@ -893,8 +894,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 155,
-   "at": 1798828717,
+   "ms": 1664,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 159450
   }
@@ -923,13 +924,13 @@
    "status": 200,
    "cors": true,
    "kind": "html",
-   "ms": 283,
-   "at": 1798828717,
+   "ms": 215,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 16955
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 133,
    "fresh": 133,
@@ -954,9 +955,9 @@
    "status": 0,
    "cors": false,
    "kind": "error",
-   "ms": 106,
-   "at": 1798828717,
-   "consecutiveFailures": 150,
+   "ms": 165,
+   "at": 1798841597,
+   "consecutiveFailures": 151,
    "error": "robots"
   }
  },
@@ -979,9 +980,9 @@
    "status": 403,
    "cors": false,
    "kind": "challenge",
-   "ms": 116,
-   "at": 1798828717,
-   "consecutiveFailures": 150,
+   "ms": 141,
+   "at": 1798841597,
+   "consecutiveFailures": 151,
    "error": "http"
   }
  },
@@ -1002,8 +1003,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 261,
-   "at": 1798828717,
+   "ms": 265,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 93759
   }
@@ -1021,7 +1022,7 @@
   "note": "partnership ask",
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
   }
  },
  {
@@ -1041,9 +1042,9 @@
    "status": 404,
    "cors": false,
    "kind": "error",
-   "ms": 298,
-   "at": 1798828717,
-   "consecutiveFailures": 150,
+   "ms": 271,
+   "at": 1798841597,
+   "consecutiveFailures": 151,
    "error": "http"
   }
  },
@@ -1063,8 +1064,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 974,
-   "at": 1798828717,
+   "ms": 904,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 50780
   }
@@ -1087,8 +1088,8 @@
    "status": 200,
    "cors": false,
    "kind": "html",
-   "ms": 253,
-   "at": 1798828717,
+   "ms": 499,
+   "at": 1798841597,
    "consecutiveFailures": 0,
    "bytes": 8859
   }
@@ -1107,7 +1108,7 @@
   "evidence": "2026-10-15: the host does not resolve",
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
   }
  },
  {
@@ -1129,10 +1130,10 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 0,
    "fresh": 0,
@@ -1159,10 +1160,10 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
    "count": 13,
    "fresh": 13,
@@ -1191,13 +1192,13 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
   },
   "lastCrawl": {
-   "at": 1798828717,
+   "at": 1798841597,
    "ok": true,
-   "count": 3718,
-   "fresh": 3718,
+   "count": 3698,
+   "fresh": 3698,
    "error": null,
    "errors": 0
   }
@@ -1224,7 +1225,7 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
   }
  },
  {
@@ -1249,7 +1250,7 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
   }
  },
  {
@@ -1279,7 +1280,42 @@
   },
   "sweep": {
    "kind": "skipped",
-   "at": 1798828717
+   "at": 1798841597
+  }
+ },
+ {
+  "id": "nightshade",
+  "label": "NightshadeRPG",
+  "kinds": [
+   "scenario"
+  ],
+  "status": "live",
+  "adapter": "nightshade.mjs",
+  "hosts": [],
+  "probe": "https://editable.uploads.dev/file/nightshaderpg-database-alpha/_catalog",
+  "evidence": "2027-01-01: one public catalog file, CORS *, 5 books, every file's size and sha256 matched; listed and linked, not copied",
+  "terms": {
+   "url": null,
+   "read": "2027-01-01",
+   "verdict": "none",
+   "note": "the generator's own public notes call reading the catalog public; no licence on the books, so their text is not mirrored; editable.uploads.dev and user.uploads.dev have no robots.txt"
+  },
+  "sweep": {
+   "status": 200,
+   "cors": true,
+   "kind": "other",
+   "ms": 640,
+   "at": 1798841597,
+   "consecutiveFailures": 0,
+   "bytes": 4911
+  },
+  "lastCrawl": {
+   "at": 1798841597,
+   "ok": true,
+   "count": 4,
+   "fresh": 4,
+   "error": null,
+   "errors": 0
   }
  }
 ]
