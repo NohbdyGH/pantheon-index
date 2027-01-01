@@ -1,13 +1,13 @@
 {
  "v": 1,
- "builtAt": 1798841597,
+ "builtAt": 1798844541,
  "base": {
   "primary": "https://cdn.jsdelivr.net/gh/NohbdyGH/pantheon-index@main/index/",
   "fallback": "https://raw.githubusercontent.com/NohbdyGH/pantheon-index/main/index/"
  },
  "sources": {
   "chub": {
-   "count": 120913,
+   "count": 120914,
    "heads": [
     "chub/head-000.json",
     "chub/head-001.json",
@@ -446,7 +446,7 @@
     "chub/rec-215.json",
     "chub/rec-216.json"
    ],
-   "bytes": 114824718,
+   "bytes": 114825568,
    "newest": "chub/new-000.json"
   },
   "chub-lorebooks": {
@@ -551,7 +551,7 @@
    "newest": "github/new-000.json"
   },
   "character-tavern": {
-   "count": 4557,
+   "count": 5260,
    "heads": [
     "character-tavern/head-000.json",
     "character-tavern/head-001.json",
@@ -561,7 +561,9 @@
     "character-tavern/head-005.json",
     "character-tavern/head-006.json",
     "character-tavern/head-007.json",
-    "character-tavern/head-008.json"
+    "character-tavern/head-008.json",
+    "character-tavern/head-009.json",
+    "character-tavern/head-010.json"
    ],
    "recs": [
     "character-tavern/rec-000.json",
@@ -572,13 +574,15 @@
     "character-tavern/rec-005.json",
     "character-tavern/rec-006.json",
     "character-tavern/rec-007.json",
-    "character-tavern/rec-008.json"
+    "character-tavern/rec-008.json",
+    "character-tavern/rec-009.json",
+    "character-tavern/rec-010.json"
    ],
-   "bytes": 5473540,
+   "bytes": 6362788,
    "newest": "character-tavern/new-000.json"
   },
   "aicharactercards": {
-   "count": 1149,
+   "count": 1150,
    "heads": [
     "aicharactercards/head-000.json",
     "aicharactercards/head-001.json",
@@ -589,7 +593,7 @@
     "aicharactercards/rec-001.json",
     "aicharactercards/rec-002.json"
    ],
-   "bytes": 1252304,
+   "bytes": 1253178,
    "newest": "aicharactercards/new-000.json"
   },
   "risu-realm": {
@@ -634,7 +638,7 @@
    "newest": "risu-realm/new-000.json"
   },
   "botbooru": {
-   "count": 6596,
+   "count": 6597,
    "heads": [
     "botbooru/head-000.json",
     "botbooru/head-001.json",
@@ -667,7 +671,7 @@
     "botbooru/rec-012.json",
     "botbooru/rec-013.json"
    ],
-   "bytes": 7868969,
+   "bytes": 7870321,
    "newest": "botbooru/new-000.json"
   },
   "bronya-rand": {
@@ -734,7 +738,7 @@
    "recs": [
     "nightshade/rec-000.json"
    ],
-   "bytes": 4662,
+   "bytes": 4942,
    "newest": "nightshade/new-000.json"
   }
  },
@@ -743,10 +747,10 @@
  "targetsUrl": "targets.json",
  "tagsUrl": "tags.json",
  "hashes": {
-  "adapters.json": "7dfbc551da8e159fd52cd0944c986a5d989282e6a32f08c9b4912f91d22e7d74",
-  "sources.json": "798b1ee1abb0fa990868bc53c417cf38c4e62318487a88ac6e72182ce35f9e0f",
+  "adapters.json": "1ffdc8c76a251e2862e30c6884c8de5bacbb15de13e61995ebfe9d0c496a98d7",
+  "sources.json": "756bce2e1c2f72764378225ecd6f4d6031efd66da0e2451203a76498156501d8",
   "targets.json": "85b5a00229c181ee00839f93b69ca908d038303023d57c3f5b137858a9ba96b7",
-  "tags.json": "f2834d1d7b9a926ffc710b2073636137fc0bff53506cdf206ecbeda97a4bfacc",
+  "tags.json": "f77977610477b11fe857e4388a244e86b0297b557069fe1417157473d4c6549b",
   "chub/rec-000.json": "ac8e64c4117bbe269a92ee458fadfe95eec1e59ca6e01b2f43b50b2cc850f21c",
   "chub/head-000.json": "19eea109a1edcb48f7b91dd9161cca748f7be5867c1cd19c4ab4c416813e1c27",
   "chub/rec-001.json": "5f3937c9182dc98e48b1d4aea116eb973c051a9ce743f22816888da6a8161a5c",
@@ -787,8 +791,8 @@
   "chub/head-018.json": "5942fba90853c92c75e3ce263e7df96d0b0deb41effe63a9fd50de6c7262c856",
   "chub/rec-019.json": "187ecbc2facf4e970dce6ffd80aa83212f34d4af66568ad6d845f95d11ae85e3",
   "chub/head-019.json": "59554b6b72bc8f2db9c354f3164f190e1655e5e841ab4a8b688bb53e0b314b0b",
-  "chub/rec-020.json": "5c1748be2bb9a9500e4bc97b8658ed3a21a8fa7fd6367b3dda010145357c854e",
-  "chub/head-020.json": "6563fc979997bf8e886617cc9677e84a56ea0d620635b4d4ddeabab150af5551",
+  "chub/rec-020.json": "716c3c8cc3f68aaba44012283ff45c6f3cbd0ee9ea878f502c1ff396cca68da9",
+  "chub/head-020.json": "db1c2e5b23aba8e0394aa1c667086587ded12d11b5d8f250aa4cbee16ff284db",
   "chub/rec-021.json": "e9b3b98e22080c4eaffd17d0ef25aacd26e79fb3273bcb1e565902a6007234c4",
   "chub/head-021.json": "2ea6533e6dff6efc16b83ff038776ea0eb292464ec757e0fddccac05b4825677",
   "chub/rec-022.json": "a063d07a9587fd8239841ec30484f2ee11a832ff726846f10fb4e5b67a4d9a6b",
@@ -1051,8 +1055,8 @@
   "chub/head-150.json": "9580571355e8d673b8a06165ddd2ec973c55e433f421ea4ed45e0c90d6290ee0",
   "chub/rec-151.json": "fd1f03c9cf8a82f7e158ad61d46e00a5c706b23bfe95ed4b91837b0716e2915b",
   "chub/head-151.json": "3d65def6b6f05bad25c7e21361a0cc14bcce39d2da8d5315bdf4bf05f47f24c8",
-  "chub/rec-152.json": "62265717631c6db7aa252a12332a476660c9e369c679e8cdd767ef09598bd34f",
-  "chub/head-152.json": "b99c93d93047bed3fe86b1390230909c3c65f4a95f9444a44bceafac7de554d2",
+  "chub/rec-152.json": "b0198a752cae63f754568dda0f452e37ded39925e3971ddfe5fc7f8dbb26ab72",
+  "chub/head-152.json": "0389c2aa35b0b8929ff1612165d4850d3117008f6697fb48ed8e5d6f60f284a9",
   "chub/rec-153.json": "0eb28588bba33fa6dc2aeca9f8782d49054511ce2dca795828ab862fd54772d2",
   "chub/head-153.json": "981ba2743101c1a6f082f5f825c884fa72c38a047e0a13635c5eeffdf311b48b",
   "chub/rec-154.json": "5d1a93bad1a761fd50e18112cd19946763c7194f22442b02ea1e1ce5dca0e209",
@@ -1107,8 +1111,8 @@
   "chub/head-178.json": "f65367fcf1e31045bbf723838efc23ac62aedf2dec25f15012bdccd7c93e5ee7",
   "chub/rec-179.json": "c0585e04316fcfdb0a12825687487cd6f7b9cb0de699608d6d73fe33a72002bd",
   "chub/head-179.json": "5d2775e344f1eba82c2f37b50a0664f44c8b16063b26c41b3d12604c33ea3f50",
-  "chub/rec-180.json": "c512391f8a3d94872e220b98525137734f635c4aa2722172a2c43517b03aa1df",
-  "chub/head-180.json": "9e0cfd67e56660d45548217b7bd579618aefc3b1067c3ed2f1838da76531d8cd",
+  "chub/rec-180.json": "1b04ef138d3e5c42deda1a776691e69c70780609dc6060ac16577db55a424980",
+  "chub/head-180.json": "0ca15d456bb4ec27c2ed881d7d09c2b0205fbe99aaf14e2c44b667f500a0f8c1",
   "chub/rec-181.json": "41abccdaf61bd7735b45dbc3a6790469a480a8ab3616803aa818b1b7df3c21c5",
   "chub/head-181.json": "4df3df25022d21a822f083515969d7d76b0154e01ddcd65f09dabd2b0d2a502c",
   "chub/rec-182.json": "e8774bbcb3693a8ce0651382f80594657b24a087d173ae9f4e9f08b2e149e2e9",
@@ -1179,9 +1183,9 @@
   "chub/head-214.json": "e34c33abb74b128049e2a6ff5a37bb6db82393203253996ae0d3bb01ec82f2b0",
   "chub/rec-215.json": "ae9b27d86f2e1caf7bd77ba415027ff3b29651d7e2acf16d0fa85e020435e19c",
   "chub/head-215.json": "63a167dc828a4025dbc21ca26fffa04eaedbe198b65f92ef2910cafc5f804aed",
-  "chub/rec-216.json": "6b8bdd86b5c0c9fa48e0abcfc8197b74c8c2486140a6ccfdc30358f5e9f98ff8",
-  "chub/head-216.json": "d01491ddbc6343bdc14d64093f0749dc56547430d478cd49d6668fcf38d238f6",
-  "chub/new-000.json": "21492a3440a692f2c30da4d8d1483ec70df7aef3c92c3733f5eb211567c001cd",
+  "chub/rec-216.json": "6f3851e4122e04fd534cd8159e4d696a8f19eb5588a1e3387c86668848ce9b48",
+  "chub/head-216.json": "f2ad0eb0162bc0477347c091844f719a2fb1abf539dcd7b482b38da1153f73f0",
+  "chub/new-000.json": "02fe22950fc455157517c50ccc1fb0ae651418ded955b9283e6ee50560a17f16",
   "chub-lorebooks/rec-000.json": "07d4a6606ac752862c094719971cda35946d42dd002b856603b9f718740f3ad9",
   "chub-lorebooks/head-000.json": "086b312248fdc1764f2fabceebd926a0cd67be9ee05643eaad44cdf59fb22a74",
   "chub-lorebooks/rec-001.json": "035b6ef27bb9fe60a6bd5bd5aa31074038fd334efa692e850de2fd41498a6db5",
@@ -1259,16 +1263,20 @@
   "character-tavern/head-006.json": "d6c42daa4774a4a71697d3043a20c0c75a38537dace22caca1e9ef8964bcd76c",
   "character-tavern/rec-007.json": "ad172cecf413f9c60a2445c3969b5a2ab53d23a28f1247f5f91c68b8f7bd9644",
   "character-tavern/head-007.json": "f8c664889b0b087c4f6be31e0010ab824b3759f90877e8555282f76f4a3d17c3",
-  "character-tavern/rec-008.json": "fc07ab039b2bf94eab55c6997cc956a87b029a0e1d289a96f047cf65d3de4d64",
-  "character-tavern/head-008.json": "f7a1d992cfe9f31accc67809ef42694ad91510c640002c2fe63d8450cf164b8d",
-  "character-tavern/new-000.json": "caca3c602a8e5e116136c12c1c5e437cb8099eeb50c225e39448d4f825b42cc7",
+  "character-tavern/rec-008.json": "09b66326294a68b8462fceb7aaf538c8c0e81530b7a96e5a5afe556fe59b1d39",
+  "character-tavern/head-008.json": "bec5119461113afd953564063458f72c627bd2f87718769387a48a7c5fb359c6",
+  "character-tavern/rec-009.json": "ddfe607bfb31dcf97df21786870e901d919303e90541633ccf379f5c46fee5af",
+  "character-tavern/head-009.json": "ce4ee8013b6232cf039f5bd26fcb7d3476c121b5c0577e0cc57c4c0a3a2fb0cb",
+  "character-tavern/rec-010.json": "d24ee8847afdf8afc436bfb1a22538b6857d63fc170de3879b1718ac16de9d65",
+  "character-tavern/head-010.json": "98e0f63ec66e924d3b4ff673f4b291af3682bc36e51272ce55d57a80844b2ee1",
+  "character-tavern/new-000.json": "a466816d5ccfb349c0470d68d0f242bc18bb95fab0e53ece0744e4843a199ff3",
   "aicharactercards/rec-000.json": "237d2576205e754df86e5b5253a8d1dd860c7c415538e94b71046cd54d8cc8c6",
   "aicharactercards/head-000.json": "ce8dbad3a374be006f6ece9da55f4fcf00d730fa8cef5def5fa5cfb75055d0ef",
   "aicharactercards/rec-001.json": "b85f580ac7840dd11258b574285f7483b78f7685523a8b09291e81c281706eb1",
   "aicharactercards/head-001.json": "7ab76aea6b6bae1b78227e8e8f0e0870070863e4ad03c3782705563401b95618",
-  "aicharactercards/rec-002.json": "09f31c3fd894e6ae17d2ab2a844d11369e48365d89730760dc6336b7d4bbfe09",
-  "aicharactercards/head-002.json": "b5d7f6798ddb109e93e71e2cdec58ea2390df19070f34fc7525382d66c4c1b4d",
-  "aicharactercards/new-000.json": "a246fa2bf20e0ed4869d420d7c4591c713bf14b265b82fd9112b972411ef9496",
+  "aicharactercards/rec-002.json": "ecda2c5a65a752af71f67c3057049f7adb671f30872fb9af0b8c2170b8613b64",
+  "aicharactercards/head-002.json": "a9200f4f4a42d8e0dccf13c5c6ef4af138a4b46b0e7d92451155be1cd47823c9",
+  "aicharactercards/new-000.json": "7d5f9345ae86815f7af5fa3dd1da30f32de31845eef8d4d72883958a84e89464",
   "risu-realm/rec-000.json": "d7351c537de6ef048696bf0b43401e8a3762c1007fa8bc9d51d53c601a188d3c",
   "risu-realm/head-000.json": "aa9544462b03472d94ebe71af8e34b59ef5a11d5ebaefb3f39baf3b11a5833cb",
   "risu-realm/rec-001.json": "15d2f1fa375c141356b6591229b65319f94674aaf14a4e3eb3eb551957334e49",
@@ -1328,9 +1336,9 @@
   "botbooru/head-011.json": "949e57aea819f8d11eaaac4cff48d0a89ab66f609916158e394458e5219ce3e0",
   "botbooru/rec-012.json": "2d355dfe10c35b5af456a41286aab58da295fd2396ef7a1f8a0c80354cecdc8c",
   "botbooru/head-012.json": "faf26fe69b98448de9f037f1f6c3411333a6218392782017a6d26c3b599c62ed",
-  "botbooru/rec-013.json": "ca18f169100916b015a809a9f89d3d15c39c3a15635253f9275273b8501c62b0",
-  "botbooru/head-013.json": "9460038e3206c44e9eb9ad35e67bb81a41d8a4bd27730f941eab0008cbc88c1e",
-  "botbooru/new-000.json": "e0a4b0d11901302fa580743304015016bae99fd0fa2a77306a37bd0efe9acdba",
+  "botbooru/rec-013.json": "2616805afcadd1973fa14852306e7b8d324001c66c125b23d407e7c46ae0399d",
+  "botbooru/head-013.json": "544dd5bddab36e2f1919cd050f01eff8ff9727d284542d8021e10d01427dad5d",
+  "botbooru/new-000.json": "6ac9024471fda93e1945e6a4f83493698e5d1e6281a204d4f3be220ccc32bcf1",
   "bronya-rand/rec-000.json": "bf27abbf505781d8c6f5a316b8a61242c93c3ffb6155c7f4116758a0da592fe0",
   "bronya-rand/head-000.json": "98929cf054b8edc4a08ce406df38471f49c99b2baa4b5c27d62b1b76877b6639",
   "bronya-rand/new-000.json": "98929cf054b8edc4a08ce406df38471f49c99b2baa4b5c27d62b1b76877b6639",
@@ -1355,9 +1363,8 @@
   "mno/rec-006.json": "9b7e3a5c86f94d400baeefdeffa821b257a4e1bca0ef3058d43395392affb57d",
   "mno/head-006.json": "47bf30b8d09b565fa06b788acf70f3480497563c015a537e701c294d84cfaebf",
   "mno/new-000.json": "5b6e468c82eb23ee2d38f8dcaf3f4831f6931b0e1cb61583e00ed1133317a5d3",
-  "nightshade/rec-000.json": "841d9f3eb70e6bc028eca107f84c116b06a23bab4924d37ac06366e49de47148",
+  "nightshade/rec-000.json": "398ef766951cbd4e98a0f0471418bf543ede4f0cae4dee543fe990238d3f8417",
   "nightshade/head-000.json": "324b89f09b07c9af1a9772445f40aff3a852b327869c35aecc1973d035445790",
   "nightshade/new-000.json": "3ead9a6856322c2a29f0364222d65fcc839a81d6fbe2667ba08c90c479b23e4b"
- },
- "commit": "2cacabb63373327318b04fa4d974e21ffca2b293"
+ }
 }
