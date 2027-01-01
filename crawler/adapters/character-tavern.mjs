@@ -6,9 +6,10 @@
 // decided to read it anyway (2026-10-20, recorded in sources.json). Card PNGs live on a CORS-open storage host.
 import { makeRecord, makeId, RecordError } from "../lib/record.mjs";
 import { isNsfwTags } from "../lib/normalise.mjs";
+import { sexualAndYoung } from "../lib/young.mjs";
 
 export const meta = {
-  id: "character-tavern", label: "Character Tavern", kinds: ["character"], status: "live", transport: "crawler",
+  id: "character-tavern", label: "Character Tavern", kinds: ["character", "lorebook"], status: "live", transport: "crawler",
   caps: { s: "index", i: true, o: true },
   sitemapUrl: "https://character-tavern.com/sitemap.xml",
   probe: "https://character-tavern.com/",
@@ -76,6 +77,15 @@ export function dataRecord(text, { ts }) {
   } catch (e) { if (e instanceof RecordError) return null; throw e; }
 }
 
+// A character that comes with a lorebook is listed a second time as that lorebook (2027-01-01): the same file, which the plugin
+// reads for its book ("cardlore"). Made from the record already held, so it costs the site no request.
+export function loreRecord(rec) {
+  if (!rec || rec.k !== "character" || rec.lb !== true || !rec.p || !rec.p.u) return null;
+  if (sexualAndYoung({ title: rec.n, text: rec.b || "", tags: rec.t, nsfw: rec.nsfw })) return null;
+  const end = "'s lorebook"; const nid = rec.id.split(":").slice(2).join(":");
+  return makeRecord({ src: meta.id, k: "lorebook", nid, n: rec.n.slice(0, 100 - end.length).trim() + end, b: `The lorebook that comes with ${rec.n}.`, t: rec.t, c: rec.c, nsfw: rec.nsfw, o: rec.o, p: { tr: "plain", u: rec.p.u, f: "cardlore" }, caps: meta.caps, tok: null, ts: rec.ts, cr: rec.cr });
+}
+
 export async function crawl(fetcher, { ts, limits = DEFAULT_LIMITS, log = () => {}, previous = [], deadline = Infinity }) {
   const budget = (limits && limits.dataPerNight) || DEFAULT_LIMITS.dataPerNight;
   let xml;
@@ -102,5 +112,8 @@ export async function crawl(fetcher, { ts, limits = DEFAULT_LIMITS, log = () => 
     } catch (e) { failed++; if (old) records.push(old); if (errors.length < 20) errors.push({ path: row.path, message: String(e.message || e) }); }
   }
   log(`${meta.id}: ${rows.length} in the sitemap, ${records.length} records, ${reads} read (${queue.length} new or changed, budget ${budget}), ${failed} failed`);
-  return { records, errors };
+  const lore = records.map(loreRecord).filter(Boolean); const now = new Set(lore.map(r => r.id)); const chars = new Set(records.map(r => r.id));
+  // A character read tonight that has lost its lorebook takes the listing with it; one not read keeps it.
+  const retire = (previous || []).filter(r => r && r.k === "lorebook" && !now.has(r.id) && chars.has(r.id.replace(":lorebook:", ":character:"))).map(r => r.id);
+  return { records: [...records, ...lore], errors, retire };
 }

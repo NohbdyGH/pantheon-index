@@ -75,3 +75,11 @@ test("crawl: sitemap down → no records and an error, so the merge keeps what i
   assert.equal(r.records.length, 0); assert.ok(r.errors.length >= 1);
   assert.equal(meta.id, "character-tavern"); assert.equal(meta.sitemapUrl, "https://character-tavern.com/sitemap.xml");
 });
+
+test("a character that comes with a lorebook is listed again as that lorebook, from the same file and with no request", async () => {
+  const { loreRecord } = await import("../crawler/adapters/character-tavern.mjs"); const { makeRecord: mk, validateRecord: ok } = await import("../crawler/lib/record.mjs");
+  const rec = (over = {}) => mk({ src: "character-tavern", k: "character", nid: "ada/harbour", n: "Harbour", b: "x", t: ["sea"], c: null, nsfw: false, o: "https://character-tavern.com/character/ada/harbour", p: { tr: "plain", u: "https://ct-cards.storage.character-tavern.com/ada/harbour.png", f: "ccv2png" }, caps: { s: "index", i: true, o: true }, ts: 5, lb: true, cr: "ada", ...over });
+  const l = loreRecord(rec()); assert.equal(ok(l).ok, true); assert.equal(l.id, "character-tavern:lorebook:ada/harbour"); assert.equal(l.n, "Harbour's lorebook"); assert.deepEqual(l.p, { tr: "plain", u: rec().p.u, f: "cardlore" }); assert.equal(l.ts, 5); assert.equal(l.cr, "ada");
+  assert.ok(loreRecord(rec({ n: "N".repeat(100) })).n.endsWith("'s lorebook"), "a long name keeps its ending");
+  assert.equal(loreRecord(rec({ lb: false })), null); assert.equal(loreRecord(l), null); assert.equal(loreRecord(rec({ nsfw: true, t: ["high school"] })), null);
+});

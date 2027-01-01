@@ -150,7 +150,8 @@
   "id": "character-tavern",
   "label": "Character Tavern",
   "kinds": [
-   "character"
+   "character",
+   "lorebook"
   ],
   "status": "live",
   "hosts": [
@@ -798,7 +799,7 @@
   "adapter": "nightshade.mjs",
   "hosts": [],
   "probe": "https://editable.uploads.dev/file/nightshaderpg-database-alpha/_catalog",
-  "evidence": "2027-01-01: one public catalog file, CORS *, 5 books, every file's size and sha256 matched; listed and linked, not copied",
+  "evidence": "2027-01-01: one public catalog file, CORS *, 5 books, every file's size and sha256 matched; read from the author's own file when opened, not copied",
   "terms": {
    "url": null,
    "read": "2027-01-01",

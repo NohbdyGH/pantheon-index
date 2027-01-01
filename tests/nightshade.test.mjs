@@ -16,12 +16,12 @@ const run = (items, { catalog = {}, previous = [], drop = [] } = {}) => {
 const ids = r => r.records.map(x => x.id.split(":")[2]);
 const was = id => ({ id: `nightshade:scenario:${id}` });
 
-test("a book is listed as a scenario that opens on its own site, and its text is not copied", async () => {
+test("a book is listed as a scenario that opens from its author's own file, and its text is not copied", async () => {
   const r = await run([entry("book-a")]); assert.deepEqual(r.errors, []); const rec = r.records[0];
   assert.deepEqual(validateRecord(rec), { ok: true, errors: [] });
   assert.equal(rec.id, "nightshade:scenario:book-a"); assert.equal(rec.n, "Title book-a"); assert.equal(rec.b, "About book-a"); assert.equal(rec.cr, "ada"); assert.equal(rec.nsfw, false);
   assert.deepEqual(rec.t, ["epic fantasy", "dungeon crawl", "ruins"]); assert.equal(rec.o, "https://perchance.org/nightshaderpg#database"); assert.equal(rec.ts, 1798789266, "seconds, not milliseconds");
-  assert.deepEqual(rec.p, { tr: null, u: null, f: null }); assert.equal(rec.caps.i, false); assert.equal(meta.caps.i, false);
+  assert.equal(rec.p.tr, "plain"); assert.match(rec.p.u, /^https:\/\/user\.uploads\.dev\/file\//); assert.equal(rec.p.f, "nsbook"); assert.equal(rec.caps.i, true); assert.equal(meta.caps.i, true); assert.equal(JSON.stringify(rec).includes("quiet harbour"), false);
   assert.equal("cr" in (await run([entry("x", book(), { author: "" })])).records[0], false, "no author, no credit line");
 });
 

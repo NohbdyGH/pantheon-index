@@ -1,13 +1,13 @@
 // NightshadeRPG's shared books (2027-01-01): the generator keeps one public catalog file and its notes call reading it public. Each
-// entry names the book's own file, its size and its sha256. Somebody else's work: Pantheon lists a book and sends the visitor to
-// its site, and keeps no copy. The book is read here only to check who is in it. A book that leaves the catalog leaves the list the
+// entry names the book's own file, its size and its sha256. Somebody else's work: Pantheon keeps no copy:
+// the plugin reads a book from its own address when somebody opens it (format "nsbook"). It is read here only to check who is in it. A book that leaves the catalog leaves the list the
 // same night. Nothing here ever throws.
 import { createHash } from "node:crypto";
 import { makeRecord, RecordError } from "../lib/record.mjs";
 import { sexualAndYoung } from "../lib/young.mjs";
 
 export const CATALOG_URL = "https://editable.uploads.dev/file/nightshaderpg-database-alpha/_catalog";
-export const meta = { id: "nightshade", label: "NightshadeRPG", kinds: ["scenario"], status: "live", transport: "crawler", caps: { s: "index", i: false, o: true } };
+export const meta = { id: "nightshade", label: "NightshadeRPG", kinds: ["scenario"], status: "live", transport: "crawler", caps: { s: "index", i: true, o: true } };
 const ORIGIN = "https://perchance.org/nightshaderpg#database"; // the site has no link to one book
 const FILE = /^https:\/\/user\.uploads\.dev\/file\/[0-9a-f]{32}\.[a-z0-9]{1,8}$/, SHA = /^[0-9a-f]{64}$/, ID = /^[A-Za-z0-9_-]{1,120}$/;
 const MOST_BOOKS = 500, MOST_BYTES = 5 * 1024 * 1024;
@@ -49,7 +49,7 @@ export async function crawl(fetcher, { ts, log = () => {}, previous = [] } = {})
     try {
       records.push(makeRecord({
         src: meta.id, k: "scenario", nid: e.id, n: str(e.title), b: str(e.description), t: [str(e.genre), ...str(e.subgenre).split(/[,/]/), ...(Array.isArray(e.tags) ? e.tags : [])], c: str(e.cover) || null, nsfw,
-        o: ORIGIN, p: null, caps: meta.caps, ts: Number.isFinite(e.updatedAt) ? Math.floor(e.updatedAt / 1000) : ts, cr: str(e.author),
+        o: ORIGIN, p: { tr: "plain", u: e.url, f: "nsbook" }, caps: meta.caps, ts: Number.isFinite(e.updatedAt) ? Math.floor(e.updatedAt / 1000) : ts, cr: str(e.author),
       }));
     } catch (err) { if (!(err instanceof RecordError)) throw err; errors.push({ message: e.id + ": " + err.message }); }
   }
