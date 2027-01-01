@@ -28,6 +28,7 @@ function fetcher(overrides = []) {
     { match: "https://raw.githubusercontent.com/someone/cards/main/alice.png", body: png }, { match: "https://raw.githubusercontent.com/someone/cards/main/lore/wi.json", body: read("fixtures/stwi.json") },
     { match: "https://character-tavern.com/sitemap.xml", kind: "text", body: '<urlset><url><loc>https://character-tavern.com/character/kinz/katy</loc><lastmod>2026-03-02T10:00:00Z</lastmod></url></urlset>' },
     { match: "https://character-tavern.com/character/kinz/katy/__data.json", kind: "text", body: JSON.stringify({ type: "data", nodes: [null, { type: "data", data: [{ character: 1, tags: 9, contentWarnings: 10, authorUsername: 11 }, { name: 2, path: 3, tagline: 4, isNSFW: 5, lastUpdatedAt: 6, tokenTotal: 7, lorebookId: 8 }, "Katy", "kinz/katy", "A puppy.", false, "2026-03-02T10:00:00Z", 367, null, [], [], "kinz"] }] }) },
+    { match: "https://api.aicharactercards.com/api/lorebooks?", body: { data: [], pagination: { total: 0 } } },
     { match: "https://api.aicharactercards.com/api/cards?page=1", body: read("fixtures/aicc-cards.json") }, { match: "https://api.aicharactercards.com/api/cards?", body: { data: [], pagination: { total: 3 } } },
     { match: "https://api.aicharactercards.com/uploads/", body: png },
     { match: "https://bronya-rand.github.io/reimagined-couscous/world-lore-books", body: fs.readFileSync("fixtures/bronya-books.html", "utf8"), kind: "text" },

@@ -177,7 +177,8 @@
   "id": "aicharactercards",
   "label": "AI Character Cards",
   "kinds": [
-   "character"
+   "character",
+   "lorebook"
   ],
   "status": "live",
   "hosts": [
@@ -185,13 +186,13 @@
    "api.aicharactercards.com"
   ],
   "probe": "https://api.aicharactercards.com/",
-  "evidence": "open JSON listing at api.aicharactercards.com/api/cards, ~560 cards; /uploads/ is CORS-open (2026-09-02)",
+  "evidence": "open JSON listing at api.aicharactercards.com/api/cards, ~560 cards; /uploads/ is CORS-open (2026-09-02); 123 lorebooks at /api/lorebooks, listed only (2027-01-01)",
   "adapter": "aicharactercards.mjs",
   "terms": {
    "url": "https://aicharactercards.com/terms",
    "read": "2026-10-15",
    "verdict": "silent",
-   "note": "no clause on crawling; downloads capped at 10 a minute per user, and the crawler never uses /download"
+   "note": "no clause on crawling; downloads capped at 10 a minute per user, and the crawler never uses /download; a visitor opening a lorebook does"
   }
  },
  {
