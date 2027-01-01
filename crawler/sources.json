@@ -786,5 +786,23 @@
    "verdict": "allows",
    "note": "code MIT; characters CC BY-SA 4.0, so the creator is always credited and every result links back to the character's page; live search only"
   }
+ },
+ {
+  "id": "nightshade",
+  "label": "NightshadeRPG",
+  "kinds": [
+   "scenario"
+  ],
+  "status": "live",
+  "adapter": "nightshade.mjs",
+  "hosts": [],
+  "probe": "https://editable.uploads.dev/file/nightshaderpg-database-alpha/_catalog",
+  "evidence": "2027-01-01: one public catalog file, CORS *, 5 books, every file's size and sha256 matched; listed and linked, not copied",
+  "terms": {
+   "url": null,
+   "read": "2027-01-01",
+   "verdict": "none",
+   "note": "the generator's own public notes call reading the catalog public; no licence on the books, so their text is not mirrored; editable.uploads.dev and user.uploads.dev have no robots.txt"
+  }
  }
 ]

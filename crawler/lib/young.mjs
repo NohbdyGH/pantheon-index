@@ -15,11 +15,13 @@ const YOUNG = [
 // Said to keep minors out, or about something else: taken away before looking.
 // School life with no college or university anywhere near it is taken to be a school for under 18s.
 const SCHOOL = /\bschool[\s-]?(?:life|days?|uniforms?|festival|trip|students?|council|clubs?|bus|nurse|kids?|year|romance|setting|harem)\b|\bafter[\s-]school\b|\bclassmates?\b|\bhomeroom\b/i;
+// An academy or a headmaster with students, or students paired with teachers, says "school" without the word (2027-01-01).
+const ACADEMY = /\b(?:student[\s-]?(?:\/|x|and)?[\s-]?teacher|teacher[\s-]?(?:\/|x|and)?[\s-]?student)s?\b|\b(?:academy|head\s?master|head\s?mistress)\b[\s\S]*\b(?:students?|pupils?)\b|\b(?:students?|pupils?)\b[\s\S]*\b(?:academy|head\s?master|head\s?mistress)\b/i;
 const COLLEGE = /\b(?:college|universit\w+|campus|adult school|18\s*\+|(?:over|at least) 18|18 (?:or|and) (?:older|over|up|above))/i;
 const FINE = /\b(?:no|not|never|without|non|zero|are no|isn't|aren't)\s+(?:any\s+)?(?:minors?|children|kids?|under-?\s?age\w*|teens?)\b|\bchildhood\b|\b(?:minors?|under-?\s?age\w*)\s+(?:are\s+)?(?:not allowed|prohibited|dni|do not interact)\b|\bminor\s+(?!girls?\b|boys?\b|child|who\b|is\b|and\b)[a-z]+/gi;
 export function sexualAndYoung({ title = "", text = "", tags = [], nsfw = false } = {}) {
   const all = [title, text, tags.join(" . ")].join("\n").normalize("NFKC");
   if (!nsfw && !SEXUAL.test(all)) return "";
   const t = all.replace(FINE, " "); for (const re of YOUNG) { const m = re.exec(t); if (m) return m[0]; }
-  const m = SCHOOL.exec(t); return m && !COLLEGE.test(t) ? m[0] : "";
+  const m = SCHOOL.exec(t) || ACADEMY.exec(t); return m && !COLLEGE.test(t) ? m[0] : "";
 }
